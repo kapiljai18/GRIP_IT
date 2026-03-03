@@ -1,18 +1,34 @@
-# React + Vite
+# GRIP-IT 🚴‍♂️
+**Premium Bike Accessories E-Commerce Platform**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+GRIP-IT is a modern, responsive web application designed for cycling enthusiasts. It provides a seamless shopping experience for premium bike gear, featuring a dynamic product catalog, user authentication, a secure checkout process, and a comprehensive administrative dashboard.
 
-Currently, two official plugins are available:
+## 🌟 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### For Customers
+* **Product Discovery:** Browse a curated selection of high-performance bike accessories.
+* **Shopping Cart:** Add, remove, and manage items with real-time total calculation.
+* **Secure Checkout:** Multiple payment options including UPI, Credit/Debit Card, and Cash on Delivery.
+* **User Profiles:** Track order history and live shipping status.
+* **Contact & Reviews:** Engage with the community and reach out to support.
 
-## React Compiler
+### For Administrators
+* **Order Management:** View incoming orders and update shipping statuses (Pending, Shipped, Delivered).
+* **Content Management:** Dynamically edit the "About Us" and promotional "Offers" sections.
+* **User & Message Dashboards:** Track registered users and respond to customer inquiries.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 🛠️ Tech Stack
+* **Frontend:** React.js, React Router DOM
+* **Styling:** CSS (Dark Theme Optimized), Inline Styling for components
+* **State Management:** React Hooks (`useState`, `useEffect`)
+* **Persistence:** Browser `localStorage` (for demonstration/mock database)
 
-Note: This will impact Vite dev & build performances.
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+Follow these steps to run the GRIP-IT project locally on your machine.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+* Node.js (v14 or higher)
+* npm or yarn package manager
+
+### Installation
